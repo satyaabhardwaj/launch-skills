@@ -7,7 +7,7 @@ Four [Claude Code](https://claude.com/claude-code) skills that build, test, hard
 | [`/overnight-launch`](skills/overnight-launch) | You have an idea (or a live app) and a free night | Asks everything in the first 10 minutes, then researches, builds, tests, secures and deploys through gates on its own. Leaves a `MORNING.md` |
 | [`/day-launch`](skills/day-launch) | You want the same work while you are around | Works to your time budget with short check-ins. Say pause, skip or deploy now at any point |
 | [`/full-hardening`](skills/full-hardening) | Your app is live and has real users and data | Audits money logic, security, screens and data. Writes a regression test for every fix. Deploys only after a verified backup |
-| [`/god-test`](skills/god-test) | You are about to merge | One command: QA on the running app, fixes, your own tests, then a code review. Needs gstack |
+| [`/god-test`](skills/god-test) | You are about to merge, in any kind of project (website, API, command-line tool, library, app) | One command: runs it, tries to break it, fixes what it finds, runs your own tests, then reviews the code |
 
 ## Install
 
@@ -20,7 +20,8 @@ cp -R launch-skills/skills/* ~/.claude/skills/
 If you already have a skill with one of these names, back it up first: this overwrites it. Then open a new Claude Code
 session in any project and type the skill's name.
 
-`/god-test` also needs [gstack](https://github.com/garrytan/gstack) by Garry Tan.
+`/god-test` works on its own, and uses [gstack](https://github.com/garrytan/gstack) by Garry Tan when it is installed
+(recommended).
 
 ## The rules they keep
 
